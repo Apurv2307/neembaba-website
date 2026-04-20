@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neem Baba & Associates — Find Your Dream Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+Devanagari:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav>
+    <div class="nav-container">
+      <div class="logo-group">
+        <img src="https://www.devvratyoga.com/wp-content/uploads/2025/09/Neem-Karoli-Baba-yogi.webp" alt="Neem Karoli Baba" class="nav-avatar">
+        <a href="#" class="logo"><span class="logo-main">नीम-बाबा</span><span class="logo-sub">& Associates</span></a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#properties">Properties</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="https://wa.me/918755893495?text=Hi%20Neem%20Baba%20%26%20Associates%2C%20I%27m%20interested%20in%20a%20property" target="_blank" rel="noopener noreferrer" class="btn btn-nav">📞 WhatsApp Us</a>
+      <button class="mobile-toggle" aria-label="Menu">☰</button>
+    </div>
+  </nav>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <span class="hero-tag">🏡 Real Estate Agency</span>
+      <h1>Find Your Dream<br><span class="highlight rotating-text"><span class="rotating-word active">House</span><span class="rotating-word">Plots</span><span class="rotating-word">Commercial Property</span></span><br>With Us in Haldwani.</h1>
+      <p>Discover the perfect property that fits your lifestyle. We offer premium residential and commercial listings across top locations of Haldwani.</p>
+      <div class="stats">
+        <div class="stat"><span class="stat-number">200+</span><span class="stat-label">Properties Listed</span></div>
+        <div class="stat"><span class="stat-number">50+</span><span class="stat-label">Happy Clients</span></div>
+        <div class="stat"><span class="stat-number">10+</span><span class="stat-label">Years Experience</span></div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Tikonia_Haldwani_02.jpg/1280px-Tikonia_Haldwani_02.jpg" alt="Tikonia Haldwani">
+    </div>
+  </section>
+
+  <section id="properties" class="properties">
+    <div class="section-header">
+      <h2>Featured Listings</h2>
+      <p>Explore our handpicked properties across prime locations</p>
+    </div>
+    <div class="property-search-bar">
+      <div class="search-input-group">
+        <input type="text" id="search-text" placeholder="Search by location, title..." autocomplete="off">
+      </div>
+      <div class="search-filter-group">
+        <select id="filter-type">
+          <option value="all">All Types</option>
+          <option value="house">House</option>
+          <option value="plot">Plot</option>
+          <option value="commercial">Commercial</option>
+        </select>
+        <select id="filter-beds">
+          <option value="all">Beds</option>
+          <option value="1">1 BHK</option>
+          <option value="2">2 BHK</option>
+          <option value="3">3 BHK</option>
+          <option value="4">4 BHK</option>
+          <option value="5">5+ BHK</option>
+        </select>
+        <select id="filter-price">
+          <option value="all">Price Range</option>
+          <option value="30">Under ₹30L</option>
+          <option value="30-60">₹30L – ₹60L</option>
+          <option value="60-100">₹60L – ₹1Cr</option>
+          <option value="100">₹1Cr+</option>
+        </select>
+        <select id="filter-status">
+          <option value="all">Status</option>
+          <option value="Ready to Move">Ready to Move</option>
+          <option value="Under Construction">Under Construction</option>
+        </select>
+        <button id="reset-filters" class="btn btn-reset">Reset</button>
+      </div>
+    </div>
+    <div class="results-bar"><span id="results-count"></span></div>
+    <div class="properties-grid" id="properties-grid">
+      <!-- Property cards rendered dynamically from JS -->
+    </div>
+  </section>
+
+  <section id="about" class="why-us">
+    <div class="section-header">
+      <span class="section-tag">Why Choose Us</span>
+      <h2>We Make It Easy To Find Your Place</h2>
+      <p>Our streamlined approach ensures a hassle-free experience</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card"><div class="feature-icon">🔍</div><h3>Search Property</h3><p>Browse our extensive database of verified properties across premium locations.</p></div>
+      <div class="feature-card"><div class="feature-icon">🤝</div><h3>Meet Agent</h3><p>Connect with our experienced agents who understand your needs perfectly.</p></div>
+      <div class="feature-card"><div class="feature-icon">📋</div><h3>Documentation</h3><p>We handle all paperwork and legal verification for a smooth transaction.</p></div>
+      <div class="feature-card"><div class="feature-icon">🔑</div><h3>Get Your Keys</h3><p>Move into your dream property with complete peace of mind.</p></div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="testimonials">
+    <div class="section-header">
+      <span class="section-tag">Testimonials</span>
+      <h2>What Our Clients Say</h2>
+      <p>Real stories from real homeowners</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Manikita helped us find the perfect villa in Jubilee Hills. The entire process was seamless and transparent."</p>
+        <div class="testimonial-author"><div class="author-avatar">RK</div><div><strong>Rajesh Kumar</strong><span>Homeowner</span></div></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Professional team, great listings, and honest advice. They made buying our first apartment stress-free."</p>
+        <div class="testimonial-author"><div class="author-avatar">PS</div><div><strong>Priya Sharma</strong><span>First-time Buyer</span></div></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Found the ideal office space for my startup through Manikita. Highly recommended for commercial properties!"</p>
+        <div class="testimonial-author"><div class="author-avatar">AV</div><div><strong>Arun Varma</strong><span>Business Owner</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Ready To Find Your Dream Home?</h2>
+    <p>Let us help you discover the perfect property. Get in touch today.</p>
+    <a href="#contact" class="btn btn-cta">Contact Us →</a>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <span class="section-tag">Get In Touch</span>
+        <h2>Let's Find Your Next Home Together</h2>
+        <p>Have a question or want to schedule a property visit? Reach out to us.</p>
+        <div class="contact-details">
+          <div class="contact-item"><span class="contact-icon">📍</span><div><strong>Address</strong><p>Kathgariya, Haldwani, Uttarakhand</p></div></div>
+          <div class="contact-item"><span class="contact-icon">📞</span><div><strong>Phone</strong><p><a href="https://wa.me/918755893495" target="_blank" rel="noopener noreferrer">+91 8755893495</a></p></div></div>
+          <div class="contact-item"><span class="contact-icon">✉️</span><div><strong>Email</strong><p><a href="mailto:apurvtewari.nuks@gmail.com">apurvtewari.nuks@gmail.com</a></p></div></div>
+        </div>
+      </div>
+      <form class="contact-form">
+        <input type="text" name="name" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email Address" required>
+        <input type="tel" name="phone" placeholder="Phone Number">
+        <select name="interest"><option value="">I'm interested in...</option><option>Buying a Home</option><option>Renting a Property</option><option>Commercial Space</option><option>Investment Advisory</option></select>
+        <textarea name="message" placeholder="Your Message..." required></textarea>
+        <button type="submit" class="btn">Send Message →</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-brand"><a href="#" class="logo"><span class="logo-main">नीम-बाबा</span><span class="logo-sub">& Associates</span></a><p>Your trusted real estate partner for finding dream properties across Haldwani.</p></div>
+      <div class="footer-links"><h4>Quick Links</h4><a href="#properties">Properties</a><a href="#about">About Us</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a></div>
+      <div class="footer-links"><h4>Property Types</h4><a href="#">Apartments</a><a href="#">Villas</a><a href="#">Commercial</a><a href="#">Plots</a></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 Neem Baba & Associates. All rights reserved.</p></div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

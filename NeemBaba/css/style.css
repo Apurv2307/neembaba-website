@@ -1,0 +1,265 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --primary: #C2410C;
+  --primary-light: #EA580C;
+  --accent: #F97316;
+  --accent-light: #FED7AA;
+  --dark: #1a1a2e;
+  --text: #4a4a5a;
+  --light: #FFFBF5;
+  --white: #ffffff;
+  --shadow: 0 8px 30px rgba(0,0,0,0.08);
+  --radius: 16px;
+}
+body { font-family: 'Plus Jakarta Sans', sans-serif; color: var(--text); line-height: 1.7; background: var(--white); overflow-x: hidden; }
+a { text-decoration: none; color: inherit; }
+
+/* NAV */
+nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(0,0,0,0.05); }
+.nav-container { max-width: 1280px; margin: 0 auto; padding: 1rem 2rem; display: flex; align-items: center; justify-content: space-between; }
+.logo-group { display: flex; align-items: center; gap: 0.6rem; }
+.nav-avatar { width: 63px; height: 63px; border-radius: 50%; object-fit: cover; border: 3px solid var(--accent); box-shadow: 0 0 12px rgba(249,115,22,0.3); }
+.logo { display: flex; flex-direction: column; line-height: 1.1; }
+.logo-main { font-family: 'Noto Sans Devanagari', sans-serif; font-size: 1.68rem; font-weight: 800; color: var(--primary); letter-spacing: 1px; }
+.logo-sub { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 0.66rem; font-weight: 600; color: var(--accent); letter-spacing: 3px; text-transform: uppercase; }
+.nav-links { display: flex; list-style: none; gap: 2rem; }
+.nav-links a { font-size: 0.95rem; font-weight: 500; color: var(--text); transition: color 0.3s; }
+.nav-links a:hover { color: var(--primary); }
+.btn { display: inline-block; background: var(--primary); color: var(--white); padding: 0.75rem 1.5rem; border-radius: 50px; font-weight: 600; font-size: 0.95rem; border: none; cursor: pointer; transition: all 0.3s; }
+.btn:hover { background: var(--primary-light); transform: translateY(-2px); box-shadow: 0 4px 15px rgba(194,65,12,0.3); }
+.btn-nav { padding: 0.6rem 1.2rem; font-size: 0.85rem; }
+.btn-sm { padding: 0.5rem 1rem; font-size: 0.8rem; background: var(--accent); }
+.btn-sm:hover { background: var(--primary); }
+.mobile-toggle { display: none; background: none; border: none; font-size: 1.5rem; cursor: pointer; }
+
+/* HERO */
+.hero { max-width: 1280px; margin: 0 auto; padding: 4rem 2rem; display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; position: relative; }
+.hero::before { content: ''; position: absolute; top: 2rem; bottom: 2rem; left: 50%; width: 100vw; transform: translateX(-50%); background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Neem_Karoli_Baba_Sculpture_in_Ram_Dass_Library.jpg/1280px-Neem_Karoli_Baba_Sculpture_in_Ram_Dass_Library.jpg') center/cover no-repeat; opacity: 0.15; z-index: 0; pointer-events: none; }
+.hero > * { position: relative; z-index: 1; }
+.hero-tag { display: inline-block; background: var(--accent-light); color: var(--primary); padding: 0.4rem 1rem; border-radius: 50px; font-size: 0.85rem; font-weight: 600; margin-bottom: 1rem; }
+.hero h1 { font-size: 3.2rem; font-weight: 800; color: var(--dark); line-height: 1.2; margin-bottom: 1rem; }
+.highlight { color: var(--accent); }
+
+/* ROTATING TEXT */
+.rotating-text { display: inline-block; position: relative; min-width: 580px; height: 1.2em; text-align: left; vertical-align: bottom; overflow: hidden; }
+.rotating-word { position: absolute; left: 0; top: 0; width: 100%; opacity: 0; transform: translateX(-50px); transition: opacity 0.6s ease, transform 0.6s ease; white-space: nowrap; }
+.rotating-word.active { opacity: 1; transform: translateX(0); }
+.rotating-word.fade-out { opacity: 0; transform: translateX(50px); }
+.hero p { font-size: 1.1rem; color: var(--text); margin-bottom: 2rem; max-width: 500px; }
+.hero-image img { width: 100%; height: 450px; object-fit: cover; object-position: center; border-radius: var(--radius); box-shadow: var(--shadow); }
+
+/* SEARCH BAR */
+.search-bar { display: flex; gap: 1rem; background: var(--white); padding: 1rem; border-radius: var(--radius); box-shadow: var(--shadow); margin-bottom: 2rem; align-items: flex-end; }
+.search-group { flex: 1; }
+.search-group label { display: block; font-size: 0.75rem; font-weight: 600; color: var(--primary); margin-bottom: 0.3rem; text-transform: uppercase; }
+.search-group select { width: 100%; padding: 0.6rem; border: 1px solid #e0e0e0; border-radius: 8px; font-family: inherit; font-size: 0.9rem; background: var(--light); }
+.btn-search { padding: 0.7rem 2rem; white-space: nowrap; }
+
+/* STATS */
+.stats { display: flex; gap: 2.5rem; margin-top: 1rem; }
+.stat-number { display: block; font-size: 1.8rem; font-weight: 800; color: var(--primary); }
+.stat-label { font-size: 0.85rem; color: var(--text); }
+
+/* SECTION HEADER */
+.section-header { text-align: center; margin-bottom: 3rem; }
+.section-tag { display: inline-block; background: var(--accent-light); color: var(--primary); padding: 0.4rem 1rem; border-radius: 50px; font-size: 0.8rem; font-weight: 600; margin-bottom: 0.8rem; }
+.section-header h2 { font-size: 2.2rem; font-weight: 800; color: var(--dark); margin-bottom: 0.5rem; }
+.section-header p { color: var(--text); font-size: 1rem; }
+
+/* PROPERTIES */
+.properties { padding: 3rem 2rem 5rem; max-width: 1280px; margin: 0 auto; position: relative; }
+
+/* PROPERTY SEARCH BAR */
+.property-search-bar { background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.2rem; margin-bottom: 1rem; }
+.search-input-group { margin-bottom: 0.8rem; }
+.search-input-group input { width: 100%; padding: 0.75rem 1rem; border: 2px solid #e0e0e0; border-radius: 10px; font-family: inherit; font-size: 0.95rem; background: var(--light); transition: border-color 0.3s; }
+.search-input-group input:focus { outline: none; border-color: var(--accent); }
+.search-filter-group { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+.search-filter-group select { flex: 1; min-width: 120px; padding: 0.6rem 0.8rem; border: 1px solid #e0e0e0; border-radius: 8px; font-family: inherit; font-size: 0.85rem; background: var(--light); cursor: pointer; }
+.search-filter-group select:focus { outline: none; border-color: var(--accent); }
+.btn-reset { padding: 0.6rem 1.2rem; font-size: 0.85rem; background: var(--text); border-radius: 8px; }
+.btn-reset:hover { background: var(--dark); }
+.results-bar { margin-bottom: 1rem; font-size: 0.85rem; color: var(--text); font-weight: 600; }
+.no-results { grid-column: 1 / -1; text-align: center; padding: 3rem; color: var(--text); font-size: 1rem; }
+
+/* CARD META */
+.card-meta { display: flex; gap: 0.6rem; flex-wrap: wrap; font-size: 0.7rem; color: var(--text); margin-bottom: 0.7rem; }
+.card-meta span { background: var(--light); padding: 0.2rem 0.5rem; border-radius: 4px; }
+.properties::before { content: ''; position: absolute; top: 2rem; bottom: 2rem; left: 50%; width: 100vw; transform: translateX(-50%); background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Kaichi_dham.jpg/1280px-Kaichi_dham.jpg') center/cover no-repeat; opacity: 0.12; z-index: 0; pointer-events: none; }
+.properties > * { position: relative; z-index: 1; }
+.properties-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 380px)); gap: 1.5rem; }
+
+/* PROPERTY CARD */
+.property-card { background: var(--white); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); transition: transform 0.3s, box-shadow 0.3s; max-width: 380px; }
+.property-card:hover { transform: translateY(-8px); box-shadow: 0 16px 40px rgba(0,0,0,0.12); }
+.property-card.hidden { display: none; }
+.card-link { display: block; text-decoration: none; color: inherit; cursor: pointer; }
+.card-image { position: relative; overflow: hidden; height: 200px; }
+.card-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
+.property-card:hover .card-image img { transform: scale(1.05); }
+.badge { position: absolute; top: 1rem; left: 1rem; padding: 0.3rem 0.8rem; border-radius: 50px; font-size: 0.75rem; font-weight: 600; }
+.badge-sale { background: var(--accent); color: var(--white); }
+.badge-rent { background: #f59e0b; color: var(--white); }
+.badge-new { background: var(--primary); color: var(--white); }
+.mb-source { position: absolute; bottom: 0.6rem; right: 0.6rem; background: rgba(0,0,0,0.7); color: #fff; font-size: 0.65rem; font-weight: 600; padding: 0.2rem 0.6rem; border-radius: 4px; letter-spacing: 0.5px; text-transform: uppercase; }
+.card-body { padding: 1rem; }
+.card-location { font-size: 0.75rem; color: var(--accent); font-weight: 600; margin-bottom: 0.2rem; }
+.card-title { font-size: 1rem; font-weight: 700; color: var(--dark); margin-bottom: 0.4rem; }
+.card-features { display: flex; gap: 0.8rem; font-size: 0.75rem; color: var(--text); margin-bottom: 0.7rem; padding-bottom: 0.7rem; border-bottom: 1px solid #f0f0f0; }
+.card-footer { display: flex; justify-content: space-between; align-items: center; }
+.card-price { font-size: 1.1rem; font-weight: 800; color: var(--primary); }
+
+/* WHY US */
+.why-us { padding: 5rem 2rem; background: var(--light); position: relative; overflow: hidden; }
+.why-us::before { content: ''; position: absolute; top: 2rem; bottom: 2rem; left: 0; right: 0; background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Early_morning_Glimpse_of_Kainchi_Dham_Nainital_2023.jpg/1280px-Early_morning_Glimpse_of_Kainchi_Dham_Nainital_2023.jpg') center/cover no-repeat; opacity: 0.18; z-index: 0; pointer-events: none; }
+.why-us > * { position: relative; z-index: 1; }
+.features-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; max-width: 1280px; margin: 0 auto; }
+.feature-card { background: var(--white); padding: 2rem; border-radius: var(--radius); text-align: center; box-shadow: var(--shadow); transition: transform 0.3s; }
+.feature-card:hover { transform: translateY(-5px); }
+.feature-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+.feature-card h3 { font-size: 1.1rem; font-weight: 700; color: var(--dark); margin-bottom: 0.5rem; }
+.feature-card p { font-size: 0.9rem; color: var(--text); }
+
+/* TESTIMONIALS */
+.testimonials { padding: 5rem 2rem; max-width: 1280px; margin: 0 auto; position: relative; }
+.testimonials::before { content: ''; position: absolute; top: 2rem; bottom: 2rem; left: 50%; width: 100vw; transform: translateX(-50%); background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Kainchi_Dhaam_Neem_Karoli_Temple.jpg/1280px-Kainchi_Dhaam_Neem_Karoli_Temple.jpg') center/cover no-repeat; opacity: 0.15; z-index: 0; pointer-events: none; }
+.testimonials > * { position: relative; z-index: 1; }
+.testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+.testimonial-card { background: var(--white); padding: 2rem; border-radius: var(--radius); box-shadow: var(--shadow); }
+.stars { color: #f59e0b; font-size: 1.2rem; margin-bottom: 1rem; }
+.testimonial-card p { font-size: 0.95rem; color: var(--text); margin-bottom: 1.5rem; font-style: italic; }
+.testimonial-author { display: flex; align-items: center; gap: 1rem; }
+.author-avatar { width: 45px; height: 45px; border-radius: 50%; background: var(--accent-light); color: var(--primary); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem; }
+.testimonial-author strong { display: block; color: var(--dark); }
+.testimonial-author span { font-size: 0.8rem; color: var(--text); }
+
+/* CTA */
+.cta { background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%); color: var(--white); text-align: center; padding: 5rem 2rem; }
+.cta h2 { font-size: 2.2rem; font-weight: 800; margin-bottom: 1rem; }
+.cta p { font-size: 1.1rem; opacity: 0.9; margin-bottom: 2rem; }
+.btn-cta { background: var(--white); color: var(--primary); padding: 1rem 2.5rem; font-size: 1rem; }
+.btn-cta:hover { background: var(--accent-light); transform: translateY(-2px); }
+
+/* CONTACT */
+.contact { padding: 5rem 2rem; background: var(--light); position: relative; overflow: hidden; }
+.contact::before { content: ''; position: absolute; top: 2rem; bottom: 2rem; left: 0; right: 0; background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/2017-12-25-18-26-41-631_Neem_karoli_baba_ji_ka_ashram_2.jpg/1280px-2017-12-25-18-26-41-631_Neem_karoli_baba_ji_ka_ashram_2.jpg') center/cover no-repeat; opacity: 0.15; z-index: 0; pointer-events: none; }
+.contact > * { position: relative; z-index: 1; }
+.contact-wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; max-width: 1100px; margin: 0 auto; align-items: start; }
+.contact-info .section-tag { margin-bottom: 1rem; }
+.contact-info h2 { font-size: 1.8rem; font-weight: 800; color: var(--dark); margin-bottom: 1rem; }
+.contact-info > p { color: var(--text); margin-bottom: 2rem; }
+.contact-details { display: flex; flex-direction: column; gap: 1.5rem; }
+.contact-item { display: flex; gap: 1rem; align-items: flex-start; }
+.contact-icon { font-size: 1.5rem; }
+.contact-item strong { display: block; color: var(--dark); margin-bottom: 0.2rem; }
+.contact-item p { font-size: 0.9rem; color: var(--text); }
+.contact-form { display: flex; flex-direction: column; gap: 1rem; }
+.contact-form input, .contact-form select, .contact-form textarea { padding: 0.9rem 1rem; border: 1px solid #e0e0e0; border-radius: 10px; font-family: inherit; font-size: 0.95rem; background: var(--white); transition: border-color 0.3s; }
+.contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { outline: none; border-color: var(--accent); }
+.contact-form textarea { min-height: 120px; resize: vertical; }
+.contact-form .btn { width: 100%; padding: 1rem; font-size: 1rem; }
+
+/* FOOTER */
+footer { background: var(--dark); color: rgba(255,255,255,0.7); padding: 4rem 2rem 2rem; }
+.footer-content { max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
+.footer-brand .logo { color: var(--white); display: inline-block; margin-bottom: 1rem; }
+.footer-brand p { font-size: 0.9rem; max-width: 300px; }
+.footer-links h4 { color: var(--white); margin-bottom: 1rem; font-size: 1rem; }
+.footer-links a { display: block; margin-bottom: 0.6rem; font-size: 0.9rem; transition: color 0.3s; }
+.footer-links a:hover { color: var(--accent); }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 2rem; text-align: center; font-size: 0.85rem; }
+
+/* ANIMATIONS */
+.fade-in { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.fade-in.visible { opacity: 1; transform: translateY(0); }
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .hero { grid-template-columns: 1fr; text-align: center; }
+  .hero p { margin: 0 auto 2rem; }
+  .hero-image { display: none; }
+  .stats { justify-content: center; }
+  .features-grid { grid-template-columns: repeat(2, 1fr); }
+  .properties-grid { grid-template-columns: repeat(2, 1fr); }
+  .contact-wrapper { grid-template-columns: 1fr; }
+  .rotating-text { min-width: 400px; }
+}
+@media (max-width: 768px) {
+  /* NAV */
+  .nav-links { display: none; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: rgba(255,255,255,0.98); backdrop-filter: blur(10px); padding: 1rem 2rem 1.5rem; gap: 0; border-bottom: 1px solid rgba(0,0,0,0.08); box-shadow: 0 8px 20px rgba(0,0,0,0.08); }
+  .nav-links.open { display: flex; }
+  .nav-links li { padding: 0.6rem 0; border-bottom: 1px solid rgba(0,0,0,0.05); }
+  .nav-links li:last-child { border-bottom: none; }
+  .nav-links a { font-size: 1rem; }
+  .btn-nav { display: none; }
+  .mobile-toggle { display: block; }
+  .nav-container { padding: 0.8rem 1rem; position: relative; }
+  .nav-avatar { width: 44px; height: 44px; border-width: 2px; }
+  .logo-main { font-size: 1.3rem; }
+  .logo-sub { font-size: 0.55rem; letter-spacing: 2px; }
+
+  /* HERO */
+  .hero { padding: 2rem 1rem; gap: 1.5rem; }
+  .hero h1 { font-size: 1.8rem; }
+  .rotating-text { min-width: unset; width: 100%; display: block; height: 1.3em; }
+  .rotating-word { white-space: normal; }
+  .hero p { font-size: 0.95rem; }
+  .hero-tag { font-size: 0.78rem; }
+
+  /* HERO SEARCH BAR */
+  .search-bar { flex-direction: column; padding: 0.8rem; gap: 0.6rem; }
+  .search-group { flex: unset; width: 100%; text-align: left; }
+  .search-group select { font-size: 0.85rem; width: 100%; }
+  .btn-search { width: 100%; padding: 0.75rem; }
+
+  /* STATS */
+  .stats { gap: 1.5rem; flex-wrap: wrap; }
+  .stat-number { font-size: 1.4rem; }
+  .stat-label { font-size: 0.75rem; }
+
+  /* SECTIONS */
+  .section-header h2 { font-size: 1.6rem; }
+  .section-header p { font-size: 0.9rem; }
+
+  /* PROPERTIES */
+  .properties { padding: 2rem 1rem 3rem; }
+  .property-search-bar { padding: 0.8rem; }
+  .search-filter-group { flex-direction: column; gap: 0.5rem; }
+  .search-filter-group select { min-width: unset; width: 100%; }
+  .btn-reset { width: 100%; text-align: center; }
+  .properties-grid { grid-template-columns: 1fr; }
+  .property-card { max-width: 100%; }
+
+  /* FEATURES */
+  .why-us { padding: 3rem 1rem; }
+  .features-grid { grid-template-columns: 1fr; gap: 1rem; }
+  .feature-card { padding: 1.5rem; }
+
+  /* TESTIMONIALS */
+  .testimonials { padding: 3rem 1rem; }
+  .testimonials-grid { grid-template-columns: 1fr; gap: 1rem; }
+
+  /* CTA */
+  .cta { padding: 3rem 1rem; }
+  .cta h2 { font-size: 1.6rem; }
+  .cta p { font-size: 0.95rem; }
+
+  /* CONTACT */
+  .contact { padding: 3rem 1rem; }
+  .contact-wrapper { grid-template-columns: 1fr; gap: 2rem; }
+  .contact-info h2 { font-size: 1.4rem; }
+
+  /* FOOTER */
+  .footer-content { grid-template-columns: 1fr; gap: 2rem; }
+  footer { padding: 2.5rem 1rem 1.5rem; }
+}
+
+@media (max-width: 400px) {
+  .hero h1 { font-size: 1.5rem; }
+  .rotating-text { height: 1.4em; }
+  .stats { gap: 1rem; }
+  .stat-number { font-size: 1.2rem; }
+  .nav-avatar { width: 38px; height: 38px; }
+  .logo-main { font-size: 1.1rem; }
+  .section-header h2 { font-size: 1.3rem; }
+}
